@@ -260,3 +260,8 @@ body{background:#0a0a0a}
 .proof{grid-template-columns:1fr!important;text-align:start}
 .proof .rcar{margin-inline:calc(-1*clamp(1rem,5vw,4rem));width:auto}
 .tft .logo{font-size:1.7rem}
+.tcard.wide{width:min(780px,92vw)}
+.tcard.wide .tph{grid-template-columns:1fr 1fr 1fr;aspect-ratio:6/3.6}
+.tcard.wide .tph b.r{left:calc(33.33% + .6rem)}.tcard.wide .tph b.rb{left:calc(66.66% + .6rem)}
+@media(max-width:520px){.tcard.wide{width:92vw}.tcard.wide .tph{aspect-ratio:1/1;height:calc(84vw*1.1)}}
+.tcard.wide .tph b.r.rb{left:calc(66.66% + .6rem)}
