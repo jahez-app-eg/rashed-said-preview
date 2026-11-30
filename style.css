@@ -235,3 +235,28 @@ body{background:#0a0a0a}
 /* hero photo fully visible below the top bar on all widths */
 .hero{padding-top:6.8rem}
 @media(min-width:861px){.hero{padding-top:7.2rem}.hero-photo{width:min(100%,calc((100svh - 8.5rem)*.75))}}
+.tcar{overflow:hidden;margin-top:1.5rem;direction:ltr;margin-inline:calc(-1*clamp(1rem,5vw,4rem))}
+.ttrack{display:flex;gap:1.2rem;width:max-content;animation:tmv 40s linear infinite}
+.tcar.paused .ttrack{animation-play-state:paused}
+@keyframes tmv{to{transform:translateX(-25%)}}
+.tcard{flex:none;width:min(520px,82vw);border-radius:1.1rem;overflow:hidden;border:2px solid var(--volt);background:#141416}
+.tcard:nth-child(even){border-color:#ff6a1f}
+.tph{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr);aspect-ratio:4/3.6;position:relative;gap:2px;background:#000;overflow:hidden}
+.tph img{width:100%;height:100%;object-fit:cover;display:block}
+.tph b{position:absolute;top:.6rem;left:.6rem;background:var(--volt);font-size:.8rem;padding:.1rem .6rem;border-radius:99px;color:#fff}.tph b.r{left:calc(50% + .6rem);background:#ff6a1f}
+.tft{height:58px;display:flex;align-items:center;justify-content:center;background:linear-gradient(#1a1a1d,#0e0e10)}
+.tpause{align-self:center;margin-top:.8rem;width:44px;height:44px;border-radius:50%;border:0;background:var(--volt);color:#fff;cursor:pointer}
+.social-bar a{font-size:.9rem;padding:.45rem .95rem}.social-bar svg{width:19px;height:19px}
+@media(max-width:520px){.social-bar a{padding:.55rem}.social-bar svg{width:22px;height:22px}.tcard{width:84vw}.tph{aspect-ratio:4/4.4}}
+.rcar{overflow:hidden;margin-top:1.5rem;direction:ltr;width:100%}
+.rtrack{display:flex;gap:1.2rem;width:max-content;animation:rmv 36s linear infinite}
+.rcar.paused .rtrack{animation-play-state:paused}
+@keyframes rmv{from{transform:translateX(-25%)}to{transform:translateX(0)}}
+.rcard{flex:none;width:min(440px,84vw);border-radius:1.1rem;overflow:hidden;border:2px solid var(--volt);background:#141416}
+.rcard:nth-child(even){border-color:#ff6a1f}
+.rph{height:260px;display:flex;align-items:center;justify-content:center;background:#0e0e10;padding:.6rem}
+.rph img{max-width:100%;max-height:100%;object-fit:contain;border-radius:.6rem}
+.proof .tpause{display:block;margin-inline:auto}
+.proof{grid-template-columns:1fr!important;text-align:start}
+.proof .rcar{margin-inline:calc(-1*clamp(1rem,5vw,4rem));width:auto}
+.tft .logo{font-size:1.7rem}
