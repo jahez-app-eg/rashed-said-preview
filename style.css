@@ -221,3 +221,7 @@ body{background:#0a0a0a}
 .hero-photo img{object-fit:cover;object-position:50% 50%}
 .hero-copy{margin:0 auto}
 @media(min-width:861px){.hero-photo{aspect-ratio:3/4;max-height:none;width:min(100%,calc(92svh*.75));margin-inline:auto}.hero-photo img{object-position:50% 50%}.hero-copy{margin:0 auto}}
+
+.reviews{display:grid;gap:1.2rem}
+.rev{border-radius:1.4rem;overflow:hidden;box-shadow:0 30px 80px -30px rgba(225,29,46,.3),0 0 0 1px var(--line)}
+.rev img{width:100%}
