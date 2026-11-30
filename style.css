@@ -216,3 +216,8 @@ body{background:#0a0a0a}
 .hero-photo img{object-position:50% 25%}
 .shot-img img{object-position:50% 25%}
 #photo2 .shot-img img{object-position:50% 40%}
+/* hero: show the whole photo, text sits below it */
+.hero-photo{aspect-ratio:3/4;-webkit-mask-image:linear-gradient(to bottom,#000 92%,transparent);mask-image:linear-gradient(to bottom,#000 92%,transparent)}
+.hero-photo img{object-fit:cover;object-position:50% 50%}
+.hero-copy{margin:0 auto}
+@media(min-width:861px){.hero-photo{aspect-ratio:3/4;max-height:none;width:min(100%,calc(92svh*.75));margin-inline:auto}.hero-photo img{object-position:50% 50%}.hero-copy{margin:0 auto}}
