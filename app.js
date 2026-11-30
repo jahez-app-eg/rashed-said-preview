@@ -54,7 +54,7 @@ $$('.split').forEach(h=>{
   if(!reduce)gsap.to(spans,{yPercent:0,duration:1.1,stagger:.12,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 85%'}});
 });
 // generic fade-ups
-['.about-copy .body','.ticks li','.plans .fine','.goals .fine','.proof .body','.contact .lead','.socials a','.contact .eyebrow'].forEach(sel=>{
+['.about-copy .body','.ticks li','.goals .fine','.proof .body','.contact .lead','.socials a','.contact .eyebrow'].forEach(sel=>{
   $$(sel).forEach((el,i)=>{if(reduce)return;gsap.from(el,{y:30,opacity:0,duration:.9,ease:'power3.out',delay:(i%4)*.08,scrollTrigger:{trigger:el,start:'top 92%'}})});
 });
 
@@ -87,7 +87,6 @@ $$('.shot').forEach(s=>{
 });
 // cards: staggered rise (plans, cert)
 if(!reduce){
-  gsap.from('.plan',{y:70,opacity:0,duration:1,stagger:.15,ease:'expo.out',scrollTrigger:{trigger:'.plans-grid',start:'top 85%'}});
   gsap.from('.cert-card',{x:-60,opacity:0,rotate:-2,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'.cert-card',start:'top 88%'}});
   gsap.from('.cert-info > *',{y:30,opacity:0,duration:.9,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:'.cert-info',start:'top 88%'}});
 }
