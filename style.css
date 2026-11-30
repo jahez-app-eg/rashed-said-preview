@@ -212,3 +212,7 @@ body{background:#0a0a0a}
 .sb-phone{margin-inline-start:auto;font-family:'Space Grotesk';font-size:.8rem;color:#cfccc4}
 .nav{background:linear-gradient(rgba(10,10,10,.85),rgba(10,10,10,0))}
 @media(max-width:520px){.social-bar a span{display:none}.social-bar a{padding:.45rem}.social-bar svg{width:18px;height:18px}}
+
+.hero-photo img{object-position:50% 25%}
+.shot-img img{object-position:50% 25%}
+#photo2 .shot-img img{object-position:50% 40%}
