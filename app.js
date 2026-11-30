@@ -86,6 +86,7 @@ $$('.shot').forEach(s=>{
   gsap.from($$('.shot-cap > *',s),{y:40,opacity:0,duration:1,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 55%'}});
 });
 if(!reduce)gsap.from('.rev',{y:60,opacity:0,duration:1,stagger:.15,ease:'expo.out',scrollTrigger:{trigger:'.reviews',start:'top 80%'}});
+if(!reduce)gsap.from('.tr',{y:70,opacity:0,duration:1,stagger:.15,ease:'expo.out',scrollTrigger:{trigger:'.tr-row',start:'top 85%'}});
 // cards: staggered rise (plans, cert)
 if(!reduce){
   gsap.from('.cert-card',{x:-60,opacity:0,rotate:-2,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'.cert-card',start:'top 88%'}});
